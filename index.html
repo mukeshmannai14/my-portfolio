@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Developer Portfolio</title>
+
+  <!-- Google Font (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">
+        <!-- Change this to your name -->
+        <span class="logo-mark">Mk</span>
+        <span class="logo-text">Mukesh kanna</span>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-tagline">Frontend Developer</p>
+          <h1>Hi, I’m <span class="accent">MUKESH KANNA</span>.</h1>
+          <p class="hero-subtitle">
+            I build clean, responsive, and user-centric web interfaces using
+            HTML, CSS, JavaScript and modern frontend frameworks.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View Projects</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+          </div>
+          <div class="hero-meta">
+            <span>📍 Chennai, India</span>
+            <span>💼 Open to work</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-avatar">
+            <!-- You can replace with an <img> tag -->
+            <span class="avatar-initials">YN</span>
+          </div>
+          <div class="hero-card-body">
+            <h2>About My Work</h2>
+            <p>
+              I focus on building scalable UI components, pixel-perfect layouts,
+              and accessible experiences that work across devices.
+            </p>
+            <ul class="hero-highlights">
+              <li>Responsive UI & mobile-first design</li>
+              <li>Reusable components and clean architecture</li>
+              <li>Performance-focused frontend</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container section-content">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <p>
+            A quick snapshot of my background, working style, and how I deliver
+            value on frontend projects.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div>
+            <p>
+              I’m a frontend developer who enjoys turning UI designs into clean,
+              maintainable code. I care about semantic HTML, scalable CSS, and
+              JavaScript that doesn’t become a jungle after three features.
+            </p>
+            <p>
+              I’m comfortable working with designers, backend devs, and
+              stakeholders to ship features end-to-end with minimal friction.
+            </p>
+          </div>
+          <div>
+            <ul class="about-list">
+              <li><strong>Experience:</strong> X+ years in frontend</li>
+              <li><strong>Specialization:</strong> SPA, responsive UI</li>
+              <li><strong>Current focus:</strong> Performance & UX</li>
+              <li><strong>Preferred stack:</strong> HTML, CSS, JS, React</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container section-content">
+        <div class="section-header">
+          <h2>Skills</h2>
+          <p>
+            Core competencies and technologies I work with on a day-to-day
+            basis.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Frontend Core</h3>
+            <ul>
+              <li>HTML5, semantic structure</li>
+              <li>CSS3, Flexbox, Grid</li>
+              <li>Modern JavaScript (ES6+)</li>
+              <li>Responsive & mobile-first design</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Frameworks & Libraries</h3>
+            <ul>
+              <li>React.js</li>
+              <li>Next.js (optional)</li>
+              <li>Tailwind / CSS Modules</li>
+              <li>Basic Redux / state management</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Tooling & Workflow</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+              <li>Webpack / Vite basics</li>
+              <li>Chrome DevTools, Lighthouse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container section-content">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <p>
+            Selected projects that reflect my approach to frontend development
+            and UI engineering.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <h3>Project One – Responsive Landing Page</h3>
+            <p>
+              A fully responsive marketing landing page with clean layout,
+              reusable components, and optimized assets.
+            </p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <h3>Project Two – React Dashboard</h3>
+            <p>
+              A dashboard with modular components, charts, and filters built in
+              React with a focus on UX and clean state management.
+            </p>
+            <ul class="project-tags">
+              <li>React</li>
+              <li>CSS</li>
+              <li>API Integration</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <h3>Project Three – Component Library</h3>
+            <p>
+              A small frontend component library with buttons, forms, and layout
+              utilities designed for reusability and consistency.
+            </p>
+            <ul class="project-tags">
+              <li>JavaScript</li>
+              <li>SCSS / CSS</li>
+              <li>Design Systems</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Docs</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container section-content">
+        <div class="section-header">
+          <h2>Contact</h2>
+          <p>
+            If you’d like to discuss a role, a project, or a collaboration,
+            drop a message here.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <ul class="contact-list">
+              <li><strong>Email:</strong><a href="#"> mukeshkannamannai04@.com</a></li>
+              <li><strong>Phone:</strong> +91-9944898317</li>
+              <li><strong>GitHub:</strong> <a href="#">github.com/yourhandle</a></li>
+              <li><strong>Portfolio:</strong> <a href="#">yourwebsite.com</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn full-width">
+              Send Message
+            </button>
+            <p class="form-status" id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span>Mukesh14. All rights reserved.</p>
+      <p class="footer-meta">Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
